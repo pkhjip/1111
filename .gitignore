@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Claude Code - transient data (never commit)
+history.jsonl
+sessions/
+telemetry/
+image-cache/
+backups/
+file-history/
+shell-snapshots/
+tasks/
+session-env/
+.last-cleanup
+.update.lock
+
+# API keys and tokens (never commit)
+# settings.json may contain ANTHROPIC_AUTH_TOKEN
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+plugins/cache/
+plugins/marketplaces/
